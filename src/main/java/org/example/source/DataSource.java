@@ -5,6 +5,5 @@ import java.util.List;
 
 public interface DataSource {
     String getSourceName();
-
-    List<MediaRecord> fetch(String query);
+    List<MediaRecord> fetch(String query, int limit);
 }

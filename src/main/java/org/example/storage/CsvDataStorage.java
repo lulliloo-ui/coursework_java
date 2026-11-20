@@ -1,21 +1,14 @@
 package org.example.storage;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.fasterxml.jackson.databind.SerializationFeature;
-import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import org.apache.commons.csv.CSVFormat;
 import org.apache.commons.csv.CSVParser;
 import org.apache.commons.csv.CSVPrinter;
 import org.apache.commons.csv.CSVRecord;
 import org.example.model.MediaRecord;
 
-import java.io.FileReader;
-import java.io.FileWriter;
-import java.io.IOException;
-import java.io.Reader;
-import java.io.Writer;
+import java.io.*;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -26,26 +19,23 @@ public class CsvDataStorage implements DataStorage {
 
     private final ObjectMapper objectMapper;
 
-    public CsvDataStorage() {
-        this.objectMapper = new ObjectMapper();
-        this.objectMapper.registerModule(new JavaTimeModule());
-        this.objectMapper.disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS);
+    public CsvDataStorage(ObjectMapper objectMapper) {
+        this.objectMapper = objectMapper;
     }
 
     @Override
     public void save(List<MediaRecord> records, String filePath, boolean append) {
-        boolean isNewFile = !new java.io.File(filePath).exists();
+        File file = new File(filePath);
+        boolean writeHeader = !append || !file.exists() || file.length() == 0;
 
         try (Writer writer = new FileWriter(filePath, append);
              CSVPrinter printer = new CSVPrinter(writer, CSVFormat.DEFAULT)) {
 
-            // Если файл новый, пишем заголовок
-            if (isNewFile) {
+            if (writeHeader) {
                 printer.printRecord("source", "category", "query", "timestamp", "fields");
             }
 
             for (MediaRecord r : records) {
-                // Превращаем Map fields в строку JSON
                 String fieldsJson = objectMapper.writeValueAsString(r.fields());
 
                 printer.printRecord(
@@ -58,7 +48,7 @@ public class CsvDataStorage implements DataStorage {
             }
 
         } catch (IOException e) {
-            throw new RuntimeException("Ошибка при сохранении в CSV: " + e.getMessage(), e);
+            throw new StorageException("Ошибка при сохранении в CSV: " + e.getMessage(), e);
         }
     }
 
@@ -67,7 +57,7 @@ public class CsvDataStorage implements DataStorage {
         List<MediaRecord> result = new ArrayList<>();
 
         try (Reader reader = new FileReader(filePath);
-             CSVParser parser = new CSVParser(reader, CSVFormat.DEFAULT.withFirstRecordAsHeader())) {
+             CSVParser parser = new CSVParser(reader, CSVFormat.DEFAULT.builder().setHeader().setSkipHeaderRecord(true).build())) {
 
             for (CSVRecord record : parser) {
                 String source = record.get("source");
@@ -76,9 +66,7 @@ public class CsvDataStorage implements DataStorage {
                 Instant timestamp = Instant.parse(record.get("timestamp"));
                 String fieldsJson = record.get("fields");
 
-                // Превращаем строку JSON обратно в Map
-                Map<String, Object> fields = objectMapper.readValue(
-                        fieldsJson,
+                Map<String, Object> fields = objectMapper.readValue(fieldsJson,
                         new TypeReference<LinkedHashMap<String, Object>>() {}
                 );
 
@@ -86,7 +74,7 @@ public class CsvDataStorage implements DataStorage {
             }
 
         } catch (IOException e) {
-            throw new RuntimeException("Ошибка при чтении CSV: " + e.getMessage(), e);
+            throw new StorageException("Ошибка при чтении CSV: " + e.getMessage(), e);
         }
 
         return result;

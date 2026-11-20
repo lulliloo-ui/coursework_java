@@ -2,7 +2,7 @@
   "source" : "TVmaze",
   "category" : "tv-show",
   "query" : "breaking bad",
-  "timestamp" : 1795016692.966423000,
+  "timestamp" : "2026-11-19T23:10:03.680838200Z",
   "fields" : {
     "title" : "Breaking Bad",
     "url" : "https://www.tvmaze.com/shows/169/breaking-bad",
@@ -15,7 +15,7 @@
   "source" : "TVmaze",
   "category" : "tv-show",
   "query" : "breaking bad",
-  "timestamp" : 1795016692.966423000,
+  "timestamp" : "2026-11-19T23:10:03.680838200Z",
   "fields" : {
     "title" : "Breaking Bad: Original Minisodes",
     "url" : "https://www.tvmaze.com/shows/27845/breaking-bad-original-minisodes",
@@ -28,7 +28,7 @@
   "source" : "TVmaze",
   "category" : "tv-show",
   "query" : "breaking bad",
-  "timestamp" : 1795016692.966423000,
+  "timestamp" : "2026-11-19T23:10:03.680838200Z",
   "fields" : {
     "title" : "Talking Bad",
     "url" : "https://www.tvmaze.com/shows/1003/talking-bad",
@@ -41,7 +41,7 @@
   "source" : "TVmaze",
   "category" : "tv-show",
   "query" : "breaking bad",
-  "timestamp" : 1795016692.966423000,
+  "timestamp" : "2026-11-19T23:10:03.680838200Z",
   "fields" : {
     "title" : "Breaking Band",
     "url" : "https://www.tvmaze.com/shows/6101/breaking-band",
@@ -54,7 +54,7 @@
   "source" : "TVmaze",
   "category" : "tv-show",
   "query" : "breaking bad",
-  "timestamp" : 1795016692.966423000,
+  "timestamp" : "2026-11-19T23:10:03.680838200Z",
   "fields" : {
     "title" : "Breaking the Band",
     "url" : "https://www.tvmaze.com/shows/37136/breaking-the-band",
@@ -67,7 +67,7 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : 1795016698.909038600,
+  "timestamp" : "2026-11-19T23:10:04.177228700Z",
   "fields" : {
     "title" : "Without Me",
     "url" : "https://www.deezer.com/track/916424",
@@ -84,7 +84,7 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : 1795016698.909814100,
+  "timestamp" : "2026-11-19T23:10:04.177228700Z",
   "fields" : {
     "title" : "Love The Way You Lie",
     "url" : "https://www.deezer.com/track/6461440",
@@ -101,7 +101,7 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : 1795016698.909814100,
+  "timestamp" : "2026-11-19T23:10:04.177228700Z",
   "fields" : {
     "title" : "The Monster",
     "url" : "https://www.deezer.com/track/72160317",
@@ -118,7 +118,7 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : 1795016698.909814100,
+  "timestamp" : "2026-11-19T23:10:04.177228700Z",
   "fields" : {
     "title" : "Till I Collapse",
     "url" : "https://www.deezer.com/track/916445",
@@ -135,24 +135,24 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : 1795016698.909814100,
+  "timestamp" : "2026-11-19T23:10:04.177228700Z",
   "fields" : {
-    "title" : "Not Afraid",
-    "url" : "https://www.deezer.com/track/6461432",
-    "rank" : 867317,
-    "duration" : 251,
+    "title" : "Lose Yourself",
+    "url" : "https://www.deezer.com/track/1109731",
+    "rank" : 980436,
+    "duration" : 326,
     "artist" : "Eminem",
     "album" : {
-      "id" : 595243,
-      "title" : "Recovery",
-      "cover_url" : "https://api.deezer.com/album/595243/image"
+      "id" : 119606,
+      "title" : "Curtain Call: The Hits",
+      "cover_url" : "https://api.deezer.com/album/119606/image"
     }
   }
 }, {
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : 1795016699.577467500,
+  "timestamp" : "2026-11-19T23:10:04.485466300Z",
   "fields" : {
     "localName" : "New Year's Day",
     "name" : "New Year's Day",
@@ -164,7 +164,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : 1795016699.577467500,
+  "timestamp" : "2026-11-19T23:10:04.485466300Z",
   "fields" : {
     "localName" : "Martin Luther King, Jr. Day",
     "name" : "Martin Luther King, Jr. Day",
@@ -176,7 +176,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : 1795016699.577467500,
+  "timestamp" : "2026-11-19T23:10:04.485466300Z",
   "fields" : {
     "localName" : "Lincoln's Birthday",
     "name" : "Lincoln's Birthday",
@@ -188,7 +188,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : 1795016699.577467500,
+  "timestamp" : "2026-11-19T23:10:04.485466300Z",
   "fields" : {
     "localName" : "Washington's Birthday",
     "name" : "Presidents Day",
@@ -200,7 +200,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : 1795016699.577467500,
+  "timestamp" : "2026-11-19T23:10:04.485466300Z",
   "fields" : {
     "localName" : "Good Friday",
     "name" : "Good Friday",
