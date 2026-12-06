@@ -44,7 +44,7 @@ public class JsonDataStorage implements DataStorage {
                 return new ArrayList<>();
             }
 
-            return objectMapper.readValue(file, new TypeReference<List<MediaRecord>>() {});
+            return objectMapper.readValue(file, new TypeReference<>() {});
 
         } catch (IOException e) {
             throw new StorageException("Ошибка при чтении JSON: " + e.getMessage(), e);

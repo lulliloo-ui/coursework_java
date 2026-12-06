@@ -1,73 +1,8 @@
 [ {
-  "source" : "TVmaze",
-  "category" : "tv-show",
-  "query" : "breaking bad",
-  "timestamp" : "2026-11-19T23:10:03.680838200Z",
-  "fields" : {
-    "title" : "Breaking Bad",
-    "url" : "https://www.tvmaze.com/shows/169/breaking-bad",
-    "premiered" : "2008-01-20",
-    "rating" : 9.2,
-    "genres" : [ "Drama", "Crime", "Thriller" ],
-    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253519.jpg"
-  }
-}, {
-  "source" : "TVmaze",
-  "category" : "tv-show",
-  "query" : "breaking bad",
-  "timestamp" : "2026-11-19T23:10:03.680838200Z",
-  "fields" : {
-    "title" : "Breaking Bad: Original Minisodes",
-    "url" : "https://www.tvmaze.com/shows/27845/breaking-bad-original-minisodes",
-    "premiered" : "2009-02-17",
-    "rating" : 7.0,
-    "genres" : [ "Comedy", "Crime" ],
-    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/216/540867.jpg"
-  }
-}, {
-  "source" : "TVmaze",
-  "category" : "tv-show",
-  "query" : "breaking bad",
-  "timestamp" : "2026-11-19T23:10:03.680838200Z",
-  "fields" : {
-    "title" : "Talking Bad",
-    "url" : "https://www.tvmaze.com/shows/1003/talking-bad",
-    "premiered" : "2013-08-11",
-    "rating" : null,
-    "genres" : [ ],
-    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/6/16586.jpg"
-  }
-}, {
-  "source" : "TVmaze",
-  "category" : "tv-show",
-  "query" : "breaking bad",
-  "timestamp" : "2026-11-19T23:10:03.680838200Z",
-  "fields" : {
-    "title" : "Breaking Band",
-    "url" : "https://www.tvmaze.com/shows/6101/breaking-band",
-    "premiered" : "2016-01-24",
-    "rating" : null,
-    "genres" : [ "Music" ],
-    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/23/59291.jpg"
-  }
-}, {
-  "source" : "TVmaze",
-  "category" : "tv-show",
-  "query" : "breaking bad",
-  "timestamp" : "2026-11-19T23:10:03.680838200Z",
-  "fields" : {
-    "title" : "Breaking the Band",
-    "url" : "https://www.tvmaze.com/shows/37136/breaking-the-band",
-    "premiered" : "2018-06-10",
-    "rating" : null,
-    "genres" : [ ],
-    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/158/396509.jpg"
-  }
-}, {
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : "2026-11-19T23:10:04.177228700Z",
+  "timestamp" : "2026-12-06T17:29:55.071155200Z",
   "fields" : {
     "title" : "Without Me",
     "url" : "https://www.deezer.com/track/916424",
@@ -84,7 +19,24 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : "2026-11-19T23:10:04.177228700Z",
+  "timestamp" : "2026-12-06T17:29:55.071155200Z",
+  "fields" : {
+    "title" : "Lose Yourself",
+    "url" : "https://www.deezer.com/track/1109731",
+    "rank" : 980436,
+    "duration" : 326,
+    "artist" : "Eminem",
+    "album" : {
+      "id" : 119606,
+      "title" : "Curtain Call: The Hits",
+      "cover_url" : "https://api.deezer.com/album/119606/image"
+    }
+  }
+}, {
+  "source" : "Deezer",
+  "category" : "music",
+  "query" : "eminem",
+  "timestamp" : "2026-12-06T17:29:55.071155200Z",
   "fields" : {
     "title" : "Love The Way You Lie",
     "url" : "https://www.deezer.com/track/6461440",
@@ -101,24 +53,24 @@
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : "2026-11-19T23:10:04.177228700Z",
+  "timestamp" : "2026-12-06T17:29:55.071155200Z",
   "fields" : {
-    "title" : "The Monster",
-    "url" : "https://www.deezer.com/track/72160317",
-    "rank" : 933798,
-    "duration" : 250,
+    "title" : "Mockingbird",
+    "url" : "https://www.deezer.com/track/1109739",
+    "rank" : 964816,
+    "duration" : 251,
     "artist" : "Eminem",
     "album" : {
-      "id" : 7090505,
-      "title" : "The Marshall Mathers LP2 (Deluxe)",
-      "cover_url" : "https://api.deezer.com/album/7090505/image"
+      "id" : 119606,
+      "title" : "Curtain Call: The Hits",
+      "cover_url" : "https://api.deezer.com/album/119606/image"
     }
   }
 }, {
   "source" : "Deezer",
   "category" : "music",
   "query" : "eminem",
-  "timestamp" : "2026-11-19T23:10:04.177228700Z",
+  "timestamp" : "2026-12-06T17:29:55.071155200Z",
   "fields" : {
     "title" : "Till I Collapse",
     "url" : "https://www.deezer.com/track/916445",
@@ -132,27 +84,10 @@
     }
   }
 }, {
-  "source" : "Deezer",
-  "category" : "music",
-  "query" : "eminem",
-  "timestamp" : "2026-11-19T23:10:04.177228700Z",
-  "fields" : {
-    "title" : "Lose Yourself",
-    "url" : "https://www.deezer.com/track/1109731",
-    "rank" : 980436,
-    "duration" : 326,
-    "artist" : "Eminem",
-    "album" : {
-      "id" : 119606,
-      "title" : "Curtain Call: The Hits",
-      "cover_url" : "https://api.deezer.com/album/119606/image"
-    }
-  }
-}, {
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : "2026-11-19T23:10:04.485466300Z",
+  "timestamp" : "2026-12-06T17:29:55.392944200Z",
   "fields" : {
     "localName" : "New Year's Day",
     "name" : "New Year's Day",
@@ -164,7 +99,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : "2026-11-19T23:10:04.485466300Z",
+  "timestamp" : "2026-12-06T17:29:55.392944200Z",
   "fields" : {
     "localName" : "Martin Luther King, Jr. Day",
     "name" : "Martin Luther King, Jr. Day",
@@ -176,7 +111,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : "2026-11-19T23:10:04.485466300Z",
+  "timestamp" : "2026-12-06T17:29:55.392944200Z",
   "fields" : {
     "localName" : "Lincoln's Birthday",
     "name" : "Lincoln's Birthday",
@@ -188,7 +123,7 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : "2026-11-19T23:10:04.485466300Z",
+  "timestamp" : "2026-12-06T17:29:55.392944200Z",
   "fields" : {
     "localName" : "Washington's Birthday",
     "name" : "Presidents Day",
@@ -200,12 +135,77 @@
   "source" : "Nager.Date",
   "category" : "holiday",
   "query" : "US",
-  "timestamp" : "2026-11-19T23:10:04.485466300Z",
+  "timestamp" : "2026-12-06T17:29:55.392944200Z",
   "fields" : {
     "localName" : "Good Friday",
     "name" : "Good Friday",
     "date" : "2026-04-03",
     "countryCode" : "US",
     "types" : [ "Public" ]
+  }
+}, {
+  "source" : "TVmaze",
+  "category" : "tv-show",
+  "query" : "breaking bad",
+  "timestamp" : "2026-12-06T17:29:55.714652900Z",
+  "fields" : {
+    "title" : "Breaking Bad",
+    "url" : "https://www.tvmaze.com/shows/169/breaking-bad",
+    "premiered" : "2008-01-20",
+    "rating" : 9.2,
+    "genres" : [ "Drama", "Crime", "Thriller" ],
+    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253519.jpg"
+  }
+}, {
+  "source" : "TVmaze",
+  "category" : "tv-show",
+  "query" : "breaking bad",
+  "timestamp" : "2026-12-06T17:29:55.714652900Z",
+  "fields" : {
+    "title" : "Breaking Bad: Original Minisodes",
+    "url" : "https://www.tvmaze.com/shows/27845/breaking-bad-original-minisodes",
+    "premiered" : "2009-02-17",
+    "rating" : 7.0,
+    "genres" : [ "Comedy", "Crime" ],
+    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/216/540867.jpg"
+  }
+}, {
+  "source" : "TVmaze",
+  "category" : "tv-show",
+  "query" : "breaking bad",
+  "timestamp" : "2026-12-06T17:29:55.714652900Z",
+  "fields" : {
+    "title" : "Talking Bad",
+    "url" : "https://www.tvmaze.com/shows/1003/talking-bad",
+    "premiered" : "2013-08-11",
+    "rating" : null,
+    "genres" : [ ],
+    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/6/16586.jpg"
+  }
+}, {
+  "source" : "TVmaze",
+  "category" : "tv-show",
+  "query" : "breaking bad",
+  "timestamp" : "2026-12-06T17:29:55.714652900Z",
+  "fields" : {
+    "title" : "Breaking Band",
+    "url" : "https://www.tvmaze.com/shows/6101/breaking-band",
+    "premiered" : "2016-01-24",
+    "rating" : null,
+    "genres" : [ "Music" ],
+    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/23/59291.jpg"
+  }
+}, {
+  "source" : "TVmaze",
+  "category" : "tv-show",
+  "query" : "breaking bad",
+  "timestamp" : "2026-12-06T17:29:55.714652900Z",
+  "fields" : {
+    "title" : "Breaking the Band",
+    "url" : "https://www.tvmaze.com/shows/37136/breaking-the-band",
+    "premiered" : "2018-06-10",
+    "rating" : null,
+    "genres" : [ ],
+    "image_url" : "https://static.tvmaze.com/uploads/images/medium_portrait/158/396509.jpg"
   }
 } ]

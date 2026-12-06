@@ -3,13 +3,11 @@ package org.example.cli;
 import org.example.model.DataFormat;
 import org.example.model.MediaRecord;
 import org.example.service.Aggregator;
-import org.example.source.DataSourceException;
 import org.example.storage.DataStorage;
 import org.example.storage.StorageException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
@@ -26,7 +24,7 @@ public class CommandLineApp {
     }
 
     public void execute(Command command) {
-        if (command.getMode() == Command.Mode.POLL) {
+        if (command.mode() == Command.Mode.POLL) {
             poll(command);
         } else {
             print(command);
@@ -34,31 +32,17 @@ public class CommandLineApp {
     }
 
     private void poll(Command command) {
-        List<MediaRecord> allRecords = new ArrayList<>();
+        List<MediaRecord> records = aggregator.pollAll(command.sources(), command.limit());
 
-        for (String sourceName : command.getSources()) {
-            String query = aggregator.defaultQuery(sourceName);
-            String description = sourceName + " query=" + query;
-
-            log.info("[START] {}", description);
-            try {
-                List<MediaRecord> records = aggregator.poll(sourceName, query, command.getLimit());
-                allRecords.addAll(records);
-                log.info("[END] {} OK records={}", description, records.size());
-            } catch (IllegalArgumentException | DataSourceException e) {
-                log.error("[END] {} ERROR {}", description, e.getMessage());
-            }
-        }
-
-        if (allRecords.isEmpty()) {
+        if (records.isEmpty()) {
             System.out.println("Нет данных для сохранения.");
             return;
         }
 
         try {
-            storages.get(command.getFormat())
-                    .save(allRecords, command.getFilePath(), command.isAppend());
-            log.info("Сохранено в {}", command.getFilePath());
+            storages.get(command.format())
+                    .save(records, command.filePath(), command.append());
+            System.out.println("Сохранено записей: " + records.size() + " в " + command.filePath());
         } catch (StorageException e) {
             log.error("Ошибка сохранения: {}", e.getMessage());
         }
@@ -67,14 +51,14 @@ public class CommandLineApp {
     private void print(Command command) {
         List<MediaRecord> records;
         try {
-            records = storages.get(command.getFormat()).load(command.getFilePath());
+            records = storages.get(command.format()).load(command.filePath());
         } catch (StorageException e) {
             log.error("Ошибка чтения: {}", e.getMessage());
             return;
         }
 
-        if (command.getSourceFilter() != null) {
-            records.removeIf(r -> !r.source().equalsIgnoreCase(command.getSourceFilter()));
+        if (command.sourceFilter() != null) {
+            records.removeIf(r -> !r.source().equalsIgnoreCase(command.sourceFilter()));
         }
 
         if (records.isEmpty()) {

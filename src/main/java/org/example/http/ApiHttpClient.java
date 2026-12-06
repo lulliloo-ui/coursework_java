@@ -17,7 +17,7 @@ public class ApiHttpClient implements HttpClientWrapper {
 
     @Override
     public String get(String url) {
-        HttpRequest request = HttpRequest.newBuilder().uri(URI.create(url)).timeout(Duration.ofSeconds(15))
+        HttpRequest request = HttpRequest.newBuilder().uri(URI.create(url)).timeout(Duration.ofSeconds(20))
                 .header("Accept", "application/json").GET().build();
 
         try {
