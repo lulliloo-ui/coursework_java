@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9c80a2ac-8428-4658-996e-d343b45b673a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/config/BeanConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/config/PollingProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/dto/ErrorResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/dto/StartRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/dto/StatusResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/polling/PollSettings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/polling/PollTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/polling/PollTaskRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/polling/PollingScheduler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/service/AlreadyRunningException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/service/PollingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/web/DataController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/web/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../src/main/java/org/example/web/PollingController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/app/AppFactory.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/cli/Command.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/cli/CommandLineApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/cli/CommandParser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/config/AppConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/http/ApiHttpClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/../src/main/java/org/example/http/ApiHttpClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/service/Aggregator.java" beforeDir="false" afterPath="$PROJECT_DIR$/../src/main/java/org/example/service/Aggregator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/source/DeezerSource.java" beforeDir="false" afterPath="$PROJECT_DIR$/../src/main/java/org/example/source/DeezerSource.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/source/NagerDateSource.java" beforeDir="false" afterPath="$PROJECT_DIR$/../src/main/java/org/example/source/NagerDateSource.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/source/TvmazeSource.java" beforeDir="false" afterPath="$PROJECT_DIR$/../src/main/java/org/example/source/TvmazeSource.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/org/example/util/JsonUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/../src/main/java/org/example/util/JsonUtils.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MVDkYtWTGkaNdcywlFgBGPAGq8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;stage__2&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/tmvaa/IdeaProjects/coursework_java/cw9_java/src/main/java/org/example/Main.java&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9c80a2ac-8428-4658-996e-d343b45b673a" name="Changes" comment="" />
+      <created>1795426988831</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795426988831</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

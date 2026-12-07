@@ -1,0 +1,11 @@
+polling:
+  threads: 3
+  interval-seconds: 10
+  format: json
+  file-path: data/results
+  append: false
+  limit: 5
+  sources:
+    tvmaze: [girls, lost]
+    deezer: [rock, jazz]
+    "[nager.date]": [DE, FR]
