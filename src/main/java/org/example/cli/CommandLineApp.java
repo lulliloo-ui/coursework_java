@@ -58,7 +58,7 @@ public class CommandLineApp {
         }
 
         if (command.sourceFilter() != null) {
-            records.removeIf(r -> !r.source().equalsIgnoreCase(command.sourceFilter()));
+            records.removeIf(r -> !r.source().equalsIgnoreCase(command.sourceFilter())); //предикат
         }
 
         if (records.isEmpty()) {
