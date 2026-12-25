@@ -21,7 +21,7 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(HttpMessageNotReadableException.class)
     @ResponseStatus(HttpStatus.BAD_REQUEST)
     public ErrorResponse unreadableBody(HttpMessageNotReadableException e) {
-        return new ErrorResponse("Некорректное тело запроса (ожидается JSON)");
+        return new ErrorResponse("Некорректное тело запроса: " + e.getMessage());
     }
 
     @ExceptionHandler(AlreadyRunningException.class)

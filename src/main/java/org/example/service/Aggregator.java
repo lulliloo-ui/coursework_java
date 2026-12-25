@@ -17,8 +17,8 @@ public class Aggregator {
         }
     }
 
-    public boolean hasSource(String sourceName) {
-        return sourceName != null && sources.containsKey(sourceName.toLowerCase());
+    public boolean isUnknownSource(String sourceName) {
+        return sourceName == null || !sources.containsKey(sourceName.toLowerCase());
     }
 
     public List<MediaRecord> poll(String sourceName, String query, int limit) {

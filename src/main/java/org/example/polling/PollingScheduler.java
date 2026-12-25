@@ -30,10 +30,6 @@ public class PollingScheduler {
         this.props = props;
     }
 
-    /**
-     * Каждая задача перепланируется через t секунд ПОСЛЕ своего завершения (fixed delay).
-     * Одновременно работают не больше n задач, потому что в пуле n потоков.
-     */
     public synchronized void start(List<PollTask> newTasks, Consumer<PollTask> action) {
         if (running) {
             throw new AlreadyRunningException("Опрос уже запущен");
@@ -46,7 +42,6 @@ public class PollingScheduler {
         running = true;
     }
 
-    /** Отменяет будущие запуски. Уже идущий опрос доводится до конца (cancel(false)). */
     public synchronized void stop() {
         for (ScheduledFuture<?> future : futures) {
             future.cancel(false);
@@ -64,7 +59,6 @@ public class PollingScheduler {
         return tasks;
     }
 
-    /** Вызывается Spring при закрытии контекста: корректно останавливаем пул. */
     @PreDestroy
     public void shutdown() {
         stop();
@@ -79,7 +73,6 @@ public class PollingScheduler {
         }
     }
 
-    // Если задача бросит исключение, ScheduledExecutor перестанет её повторять. Поэтому ловим всё.
     private void runSafely(Consumer<PollTask> action, PollTask task) {
         try {
             action.accept(task);

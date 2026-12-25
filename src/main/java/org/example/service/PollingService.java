@@ -40,7 +40,7 @@ public class PollingService {
         }
         StartRequest req = request == null ? new StartRequest(null, null, null) : request;
 
-        DataFormat format = req.format() == null ? parseFormat(props.getFormat()) : parseFormat(req.format());
+        DataFormat format = parseFormat(req.format());
         boolean append = parseAppend(req.mode());
         List<PollTask> tasks = buildTasks(req.sources());
         String path = filePath(format);
@@ -66,7 +66,7 @@ public class PollingService {
 
     public List<MediaRecord> getData(String source, String format) {
         DataFormat dataFormat = format == null ? activeFormat : parseFormat(format);
-        if (source != null && !aggregator.hasSource(source)) {
+        if (source != null && aggregator.isUnknownSource(source)) {
             throw new IllegalArgumentException("Неизвестный источник: " + source);
         }
         List<MediaRecord> all = storage.load(dataFormat, filePath(dataFormat));
@@ -86,10 +86,17 @@ public class PollingService {
         Map<String, List<String>> chosen =
                 (requested == null || requested.isEmpty()) ? props.getSources() : requested;
 
-        Set<PollTask> tasks = new LinkedHashSet<>();
+        Collection<PollTask> tasks;
+
+        if (props.getIntervalSeconds() == 0) {
+            tasks = new ArrayList<>();
+        } else {
+            tasks = new LinkedHashSet<>();
+        }
+
         for (Map.Entry<String, List<String>> entry : chosen.entrySet()) {
             String name = entry.getKey().trim().toLowerCase();
-            if (!aggregator.hasSource(name)) {
+            if (aggregator.isUnknownSource(name)) {
                 throw new IllegalArgumentException("Неизвестный источник: " + entry.getKey());
             }
             List<String> queries = entry.getValue();
@@ -117,6 +124,10 @@ public class PollingService {
     }
 
     private DataFormat parseFormat(String value) {
+        if (value == null) {
+            value = props.getFormat();
+        }
+
         try {
             return DataFormat.valueOf(value.trim().toUpperCase());
         } catch (IllegalArgumentException | NullPointerException e) {

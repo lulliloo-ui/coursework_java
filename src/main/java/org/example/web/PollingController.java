@@ -5,7 +5,6 @@ import org.example.dto.StatusResponse;
 import org.example.service.PollingService;
 import org.springframework.web.bind.annotation.*;
 
-/** Тонкий контроллер: принимает запрос и передаёт его сервису. */
 @RestController
 @RequestMapping("/polling")
 public class PollingController {
